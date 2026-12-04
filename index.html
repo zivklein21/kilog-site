@@ -119,8 +119,8 @@
   <img class="logo" src="logo.png" alt="Kilog">
   <h1 data-lang="he">מדיניות פרטיות</h1>
   <h1 data-lang="en" dir="ltr">Privacy Policy</h1>
-  <div class="updated" data-lang="he">Kilog · עודכן לאחרונה: 1 בדצמבר 2026</div>
-  <div class="updated" data-lang="en" dir="ltr">Kilog · Last updated: December 1, 2026</div>
+  <div class="updated" data-lang="he">Kilog · עודכן לאחרונה: 4 בדצמבר 2026</div>
+  <div class="updated" data-lang="en" dir="ltr">Kilog · Last updated: December 4, 2026</div>
   <div class="lang" role="group" aria-label="Language">
     <button id="btn-he" class="on" onclick="setLang('he')">עברית</button>
     <button id="btn-en" onclick="setLang('en')">English</button>
@@ -171,10 +171,10 @@
       <h2>חיבור ל-Arbox (לא חובה)</h2>
       <p>בחיבור האפליקציה ל-Arbox, היא קוראת רק את רשימת השיעורים שנקבעו (שם השיעור, תאריך ושעה), כדי לדעת מתי היו אימונים ולהזכיר לתעד אותם.</p>
       <ul>
-        <li>מפתח הגישה האישי נשמר <strong>רק בטלפון</strong>, ולא נשמר אצל Supabase.</li>
-        <li>הבקשות ל-Arbox עוברות דרך שרת קטן שמפעילה מנהלת האפליקציה. כדי להתחבר ל-Arbox בשם בעלי החשבון, פרטי ההתחברות ל-Arbox שנמסרו בעת ההגדרה שמורים בשרת הזה.</li>
+        <li>את פרטי ההתחברות ל-Arbox (אימייל וסיסמה) מזינים באפליקציה פעם אחת. הם נשלחים בחיבור מוצפן (HTTPS) לשרת קטן שמפעילה מנהלת האפליקציה, שבודק אותם מול Arbox ושומר אותם <strong>מוצפנים</strong> (הסיסמה מוצפנת ב-AES-256), במסד נתונים שרק השרת יכול לגשת אליו. השרת משתמש בהם רק כדי להתחבר ל-Arbox בשם בעלי החשבון.</li>
+        <li>בתמורה השרת מחזיר מפתח גישה אישי, שנשמר באחסון המאובטח של הטלפון. הסיסמה לא נשמרת בטלפון.</li>
         <li>החיבור הוא לקריאה בלבד. האפליקציה לא קובעת, לא מבטלת ולא משנה דבר ב-Arbox.</li>
-        <li>אפשר להתנתק בכל רגע מההגדרות. למחיקת פרטי ההתחברות גם מהשרת, יש לפנות אלינו.</li>
+        <li>התנתקות מ-Arbox בהגדרות, יציאה מהחשבון או מחיקת החשבון מוחקות את פרטי ההתחברות מהשרת.</li>
       </ul>
     </section>
 
@@ -250,10 +250,10 @@
       <h2>Arbox connection (optional)</h2>
       <p>If you choose to connect Arbox, the app reads only the list of classes you booked (class name, date and time), to know when you trained and remind you to log it.</p>
       <ul>
-        <li>Your personal access key is stored <strong>only on your phone</strong>, never in Supabase.</li>
-        <li>Requests to Arbox go through a small server run by the app's administrator. To sign in to Arbox on your behalf, that server stores the Arbox login details you provided during setup.</li>
+        <li>You enter your Arbox login details (email and password) in the app once. They are sent over an encrypted connection (HTTPS) to a small server run by the app's administrator, which checks them with Arbox and stores them <strong>encrypted</strong> (the password with AES-256) in a database only that server can access. The server uses them only to sign in to Arbox on your behalf.</li>
+        <li>In return, the server gives your phone a personal access key, kept in the phone's secure storage. Your password is never stored on the phone.</li>
         <li>The connection is read-only. The app never books, cancels or changes anything in Arbox.</li>
-        <li>You can disconnect at any time in settings. To have your Arbox login details deleted from the server as well, contact us.</li>
+        <li>Disconnecting Arbox in settings, signing out, or deleting your account deletes your login details from the server.</li>
       </ul>
     </section>
 
