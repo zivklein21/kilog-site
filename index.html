@@ -119,8 +119,8 @@
   <img class="logo" src="logo.png" alt="Kilog">
   <h1 data-lang="he">מדיניות פרטיות</h1>
   <h1 data-lang="en" dir="ltr">Privacy Policy</h1>
-  <div class="updated" data-lang="he">Kilog · עודכן לאחרונה: 4 בדצמבר 2026</div>
-  <div class="updated" data-lang="en" dir="ltr">Kilog · Last updated: December 4, 2026</div>
+  <div class="updated" data-lang="he">Kilog · עודכן לאחרונה: 7 בדצמבר 2026</div>
+  <div class="updated" data-lang="en" dir="ltr">Kilog · Last updated: December 7, 2026</div>
   <div class="lang" role="group" aria-label="Language">
     <button id="btn-he" class="on" onclick="setLang('he')">עברית</button>
     <button id="btn-en" onclick="setLang('en')">English</button>
@@ -146,15 +146,16 @@
       <h2>איזה מידע נשמר</h2>
       <ul>
         <li><strong>פרטי חשבון:</strong> כתובת אימייל וסיסמה. הסיסמה נשמרת מוצפנת, ואין לנו גישה אליה.</li>
-        <li><strong>נתוני אימון שמוזנים באפליקציה:</strong> אימונים, תרגילים, משקלים, חזרות, סטים, תאריכים והערות.</li>
+        <li><strong>נתוני אימון שמוזנים באפליקציה:</strong> אימונים, תרגילים, משקלים, חזרות, סטים, תאריכים והערות. באימון שמתועד בזמן אמת נשמרות גם שעות ההתחלה והסיום.</li>
+        <li><strong>דופק באימון (רק בחיבור ל-Apple Health / Health Connect):</strong> הדופק הממוצע והמקסימלי של כל אימון שתועד בזמן אמת. ראו למטה.</li>
         <li><strong>הגדרות:</strong> יחידות משקל, ימי ושעות אימון, העדפות תזכורות ומראה.</li>
       </ul>
-      <p>לא נאסף מידע על מיקום, אנשי קשר, תמונות או נתוני בריאות, ואין באפליקציה כלי ניתוח או פרסום של צד שלישי.</p>
+      <p>לא נאסף מידע על מיקום, אנשי קשר או תמונות. נתוני בריאות נקראים רק בחיבור ל-Apple Health / Health Connect, ורק בהיקף שמתואר למטה. אין באפליקציה כלי ניתוח או פרסום של צד שלישי.</p>
     </section>
 
     <section>
       <h2>איך משתמשים במידע</h2>
-      <p>המידע משמש רק להפעלת האפליקציה: הצגת המשקל האחרון, שמירת התיעוד, הצגת גרפי התקדמות ושיאים, ושליחת תזכורת לתעד אימון. המידע לא נמכר, לא מושכר ולא משותף לצורכי שיווק.</p>
+      <p>המידע משמש רק להפעלת האפליקציה: הצגת המשקל האחרון, שמירת התיעוד, הצגת גרפי התקדמות ושיאים, הצגת הדופק במהלך אימון, ושליחת תזכורת לתעד אימון. המידע לא נמכר, לא מושכר ולא משותף לצורכי שיווק.</p>
     </section>
 
     <section>
@@ -175,6 +176,17 @@
         <li>בתמורה השרת מחזיר מפתח גישה אישי, שנשמר באחסון המאובטח של הטלפון. הסיסמה לא נשמרת בטלפון.</li>
         <li>החיבור הוא לקריאה בלבד. האפליקציה לא קובעת, לא מבטלת ולא משנה דבר ב-Arbox.</li>
         <li>התנתקות מ-Arbox בהגדרות, יציאה מהחשבון או מחיקת החשבון מוחקות את פרטי ההתחברות מהשרת.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Apple Health ו-Health Connect (לא חובה)</h2>
+      <p>החיבור כבוי עד שמפעילים אותו בהגדרות ← "חיבור לשעון". לפני בקשת ההרשאה מהטלפון מוצג הסבר, ובמסך ההרשאות של Apple Health (באייפון) או Health Connect (באנדרואיד) בוחרים מה לאשר. בלי החיבור האפליקציה לא קוראת ולא כותבת שום נתון בריאות.</p>
+      <ul>
+        <li><strong>מה נכתב:</strong> כל אימון שמסיימים ב"סיום אימון" נשמר ב-Apple Health / Health Connect כ"אימון כוח", עם שעת ההתחלה, הסיום והמשך. מחיקת התיעוד באפליקציה מוחקת גם את האימון משם.</li>
+        <li><strong>מה נקרא:</strong> דופק בלבד, ורק בין "התחלת אימון" ל"סיום אימון". הדופק הנוכחי והממוצע מוצגים במהלך האימון. בסיומו נשמרים עם התיעוד <strong>רק שני מספרים</strong>, הדופק הממוצע והמקסימלי, יחד עם שאר נתוני האימון ב-Supabase. מדידות הדופק עצמן לא נשמרות ולא נשלחות לשום מקום.</li>
+        <li>שום נתון אחר מ-Apple Health / Health Connect לא נקרא. נתוני בריאות לא משמשים לפרסום, לא נמכרים, לא מועברים לאף צד שלישי ולא נשמרים ב-iCloud.</li>
+        <li><strong>ניתוק:</strong> בהגדרות ← "חיבור לשעון" ← "ניתוק" כל קריאה וכתיבה נעצרות מיד. את ההרשאות עצמן מבטלים באפליקציית Health (פרופיל ← אפליקציות ← Kilog) או בהגדרות Health Connect. מחיקת החשבון מוחקת גם את הדופק שנשמר עם התיעודים. אימונים שכבר נכתבו ל-Apple Health / Health Connect נשארים שם, ואפשר למחוק אותם משם.</li>
       </ul>
     </section>
 
@@ -225,15 +237,16 @@
       <h2>What we store</h2>
       <ul>
         <li><strong>Account details:</strong> email address and password. The password is stored hashed; we can't see it.</li>
-        <li><strong>Workout data you enter:</strong> workouts, exercises, weights, reps, sets, dates and notes.</li>
+        <li><strong>Workout data you enter:</strong> workouts, exercises, weights, reps, sets, dates and notes. For a workout logged live, also its start and end time.</li>
+        <li><strong>Workout heart rate (only if you connect Apple Health / Health Connect):</strong> the average and maximum heart rate of each workout logged live. See below.</li>
         <li><strong>Settings:</strong> weight units, training days and times, reminder and appearance preferences.</li>
       </ul>
-      <p>We don't collect location, contacts, photos or health data, and the app contains no third-party analytics or advertising SDKs.</p>
+      <p>We don't collect location, contacts or photos. Health data is read only if you connect Apple Health / Health Connect, and only as described below. The app contains no third-party analytics or advertising SDKs.</p>
     </section>
 
     <section>
       <h2>How we use it</h2>
-      <p>Only to run the app: showing your last weight, saving your logs, showing progress charts and records, and reminding you to log a workout. We don't sell, rent or share your data for marketing.</p>
+      <p>Only to run the app: showing your last weight, saving your logs, showing progress charts and records, showing your heart rate during a workout, and reminding you to log a workout. We don't sell, rent or share your data for marketing.</p>
     </section>
 
     <section>
@@ -254,6 +267,17 @@
         <li>In return, the server gives your phone a personal access key, kept in the phone's secure storage. Your password is never stored on the phone.</li>
         <li>The connection is read-only. The app never books, cancels or changes anything in Arbox.</li>
         <li>Disconnecting Arbox in settings, signing out, or deleting your account deletes your login details from the server.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Apple Health and Health Connect (optional)</h2>
+      <p>The connection is off until you turn it on in Settings → "Watch &amp; health". An explanation is shown before your phone asks for permission, and you choose what to allow in the Apple Health (iPhone) or Health Connect (Android) permission screen. Without it, the app reads and writes no health data at all.</p>
+      <ul>
+        <li><strong>What is written:</strong> each workout you finish with "Finish workout" is saved to Apple Health / Health Connect as "Strength training", with its start time, end time and duration. Deleting the log in the app deletes the workout there too.</li>
+        <li><strong>What is read:</strong> heart rate only, and only between "Start workout" and "Finish workout". Your current and average heart rate are shown during the workout. When it ends, <strong>only two numbers</strong>, the average and the maximum, are saved with the log, alongside the rest of your workout data in Supabase. The individual heart-rate readings are never stored or sent anywhere.</li>
+        <li>No other Apple Health / Health Connect data is read. Health data is never used for advertising, sold, shared with any third party, or stored in iCloud.</li>
+        <li><strong>Disconnecting:</strong> Settings → "Watch &amp; health" → "Disconnect" stops all reading and writing immediately. You remove the permissions themselves in the Health app (Profile → Apps → Kilog) or in Health Connect settings. Deleting your account also deletes the heart rate saved with your logs. Workouts already written to Apple Health / Health Connect stay there, and you can delete them there.</li>
       </ul>
     </section>
 
